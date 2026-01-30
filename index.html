@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JERSEYLYN C. QUIAMBAO | SVT Edition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Montserrat:wght@300;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<canvas id="diamondCanvas"></canvas>
+
+<header id="home">
+    <div class="hero-container">
+        <div class="unit-tag">KDRAMA // MUSIC // READING</div>
+        <h1 class="sparkle-text">JERSEYLYN C. QUIAMBAO</h1>
+        <p class="section">BSIT-NW2C</p>
+    </div>
+</header>
+
+<nav>
+    <div class="diamond-nav">
+        <a href="#home" class="active">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#contact">CONTACT</a>
+    </div>
+</nav>
+
+<main>
+    <section id="about">
+        <div class="premium-card">
+            <div class="image-frame">
+                <img src="profile.png" alt="Jerseylyn" class="profile-img">
+                <div class="diamond-corner top-left"></div>
+                <div class="diamond-corner bottom-right"></div>
+            </div>
+            <h2>About Me</h2>
+            <p>I am JERSEYLYN C. QUIAMBAO, a BSIT student from Orani, Bataan. Much like SEVENTEEN, I believe in the power of teamwork and hard work. I am dedicated to honing my craft and creating harmonious digital experiences.</p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="premium-card">
+            <h2>Skills</h2>
+            <div class="skill-container">
+                <div class="skill-box">
+                    <span class="skill-label">Development</span>
+                    <p>HTML / CSS / Java / C#</p>
+                </div>
+                <div class="skill-box">
+                    <span class="skill-label">Soft Skills</span>
+                    <p>Teamwork / Leadership / Problem Solving</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="premium-card">
+            <h2>Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>Project 'CARAT'</h3>
+                    <p>Personal portfolio built with high-end aesthetic animations and clean code structure.</p>
+                </div>
+                <div class="project-card">
+                    <h3>System Architecture</h3>
+                    <p>Logic-based programming projects focusing on efficiency and synchronization.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="contact-footer">
+            <h2>Let's_Connect</h2>
+            <p>Email: <a href="mailto:lawrenceguan@email.com" class="svt-link">qjerseylyn@email.com</a></p>
+            <p>Facebook: <a href="https://www.facebook.com/jerseylynzheyzhey" target="_blank" class="svt-link">fb.com/jerseylynzheyzhey</a></p>
+        </div>
+    </section>
+</main>
+
+<div class="audio-controller">
+    <button id="music-toggle">
+        <div class="diamond-icon">◆</div>
+        <span id="music-status">Campfire.mp3</span>
+    </button>
+</div>
+
+<audio id="bg-music" loop>
+    <source src="Campfire.mp3" type="audio/mpeg">
+</audio>
+
+<footer>
+    <p>© 2026 Jerseylyn C. Quiambao // 17 DIAMONDS</p>
+</footer>
+
+</body>
+</html>
